@@ -21,3 +21,8 @@ Use Conventional Commits such as:
 - fix:
 - docs:
 - chore:
+## AI Tool
+Cursor AI
+
+## Status
+Week 1 setup completed.
