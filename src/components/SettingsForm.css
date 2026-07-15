@@ -1,0 +1,119 @@
+.settings {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.settings__header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.settings__header p {
+  margin: 0 0 1.5rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.settings__group {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem 1.25rem 1.25rem;
+  margin: 0 0 1.25rem;
+}
+
+.settings__group legend {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #475569;
+  padding: 0 0.25rem;
+}
+
+.settings__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.settings__field:last-child {
+  margin-bottom: 0;
+}
+
+.settings__field input,
+.settings__field select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  transition: border-color 0.15s;
+}
+
+.settings__field input:focus,
+.settings__field select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.settings__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.settings__checkbox input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #3b82f6;
+}
+
+.settings__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.settings__btn {
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s;
+}
+
+.settings__btn--primary {
+  background: #3b82f6;
+  color: #ffffff;
+}
+
+.settings__btn--primary:hover {
+  background: #2563eb;
+}
+
+.settings__btn--secondary {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.settings__btn--secondary:hover {
+  background: #e2e8f0;
+}
+
+.settings__message {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  color: #16a34a;
+  text-align: center;
+}
